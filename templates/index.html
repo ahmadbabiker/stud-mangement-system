@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><title>Student Management System</title>
+<style>
+body { font-family: Arial; margin: 40px; background: #f4f4f4; }
+table { width: 100%; background: white; border-collapse: collapse; }
+th, td { padding: 12px; border: 1px solid #ddd; text-align: left; }
+th { background: #007bff; color: white; }
+.btn { padding: 8px 15px; background: #007bff; color: white; text-decoration: none; border-radius: 5px; }
+.btn-red { background: #dc3545; }
+</style>
+</head>
+<body>
+<h1>Student Management System - Cloud Computing Project</h1>
+<a href="/add" class="btn">Add New Student</a>
+<a href="/search" class="btn">Search Student</a><br><br>
+<table>
+<tr><th>ID</th><th>Name</th><th>Student ID</th><th>Email</th><th>Course</th><th>Action</th></tr>
+{% for s in students %}
+<tr><td>{{ s[0] }}</td><td>{{ s[1] }}</td><td>{{ s[2] }}</td><td>{{ s[3] }}</td><td>{{ s[4] }}</td><td><a href="/delete/{{ s[0] }}" class="btn btn-red">Delete</a></td></tr>
+{% endfor %}
+</table>
+</body>
+</html>

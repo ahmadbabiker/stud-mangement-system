@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html><head><title>Search</title></head>
+<body style="font-family: Arial; margin: 40px;">
+<h2>Search Student</h2>
+<form method="POST">
+<input type="text" name="query" placeholder="Enter name or ID" required>
+<button type="submit">Search</button>
+</form><br>
+{% for s in results %}
+<p>{{ s[1] }} - {{ s[2] }} - {{ s[3] }} - {{ s[4] }}</p>
+{% endfor %}
+<br><a href="/">Back</a>
+</body></html>
