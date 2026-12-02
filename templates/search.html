@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><title>Search Results</title></head>
+<body>
+<h1>Search Results</h1>
+<form method="POST" action="/search">
+<input type="text" name="query" placeholder="Search by name or ID" required>
+<button type="submit">Search</button>
+</form>
+<br>
+<table border="1">
+<tr><th>ID</th><th>Name</th><th>Student ID</th><th>Email</th><th>Course</th></tr>
+{% for s in results %}
+<tr><td>{{ s[0] }}</td><td>{{ s[1] }}</td><td>{{ s[2] }}</td><td>{{ s[3] }}</td><td>{{ s[4] }}</td></tr>
+{% endfor %}
+</table>
+<br>
+<a href="/">Back to Home</a>
+</body>
+</html>
